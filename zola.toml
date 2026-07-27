@@ -1,16 +1,46 @@
-# The URL the site will be built for
 base_url = "https://adudetryingstuff.com"
-
-# Whether to automatically compile all Sass files in the sass directory
+theme = "devlab-theme"
+title = "A Dude Trying Stuff"
+author = "Ben Guerrero"
 compile_sass = true
-
-# Whether to build a search index to be used later on by a JavaScript library
 build_search_index = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+exclude_paginated_pages_in_sitemap = "all"
+
+[search]
+include_title = true
+include_description = true
+include_content = true
 
 [markdown]
 
 [markdown.highlighting]
-theme = "catppuccin-mocha"
+light_theme = "github-light"
+dark_theme = "github-dark"
 
-[extra]
-# Put all your custom variables here
+[extra.devlab.navigation]
+links = [
+  #{ name = "Home", path = "/" },
+  { name = "Projects", path = "/projects/", kind = "blog" }
+]
+
+
+[extra.devlab.brand]
+logo_text = "A Dude Trying Stuff"
+footer_text = "A Dude Trying Stuff"
+show_logo_mark = false
+logo_mark_path = "/brand/icon.png"
+
+[extra.devlab.blog]
+path = "/projects/"
+
+[extra.devlab.appearance]
+default_mode = "system"
+show_toggle = true
+
+[extra.devlab.search]
+index = "search_index.en.js"
+
+[extra.devlab.seo]
+og_image = ""

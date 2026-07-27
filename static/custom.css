@@ -1,0 +1,30 @@
+/* ===================================================
+   Space Corgi Deskmat Palette - Zola DevLab Theme
+   =================================================== */
+
+/* --- Dark Mode (Default / Space Sky) --- */
+:root,
+[data-theme="dark"] {
+  --bg-color: #181528;
+  --bg-secondary: #242038;
+  --text-color: #ece8f5;
+  --text-muted: #9c92b3;
+  --accent-color: #e86a38;      /* Corgi Warm Orange */
+  --accent-hover: #f07b4d;
+  --secondary-accent: #8b7aa3;  /* Crater Mauve */
+  --border-color: #372f4d;
+  --code-bg: #211c33;
+}
+
+/* --- Light Mode (Lunar Surface & Switch Body) --- */
+[data-theme="light"] {
+  --bg-color: #f4f1f7;
+  --bg-secondary: #e4ddeb;
+  --text-color: #221c35;
+  --text-muted: #61567a;
+  --accent-color: #d95a2b;      /* Slightly deeper Corgi Orange for contrast */
+  --accent-hover: #b8451b;
+  --secondary-accent: #796792;  /* Deep Lunar Lilac */
+  --border-color: #c6bdd4;
+  --code-bg: #e9e3f0;
+}
